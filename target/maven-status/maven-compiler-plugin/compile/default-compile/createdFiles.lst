@@ -1,0 +1,6 @@
+ru\leus\data_service\api\EventsApi.class
+ru\leus\data_service\controller\UserEventController.class
+ru\leus\data_service\dao\UserEventDAO.class
+ru\leus\data_service\DataServiceApplication.class
+ru\leus\data_service\api\ApiUtil.class
+ru\leus\data_service\model\UserEvent.class
